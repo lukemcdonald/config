@@ -1,9 +1,9 @@
 import type { OxfmtConfig } from 'oxfmt'
 import type ultracite from 'ultracite/oxfmt'
 
-type Ultracite = typeof ultracite
+// Always set by Ultracite. Typed exactly, so repos can spread them.
+type Spreadable = 'ignorePatterns' | 'sortTailwindcss'
 
-// Keeps these two required, so repos can spread them without a type error.
-declare const config: OxfmtConfig & Pick<Ultracite, 'ignorePatterns' | 'sortTailwindcss'>
+declare const config: Omit<OxfmtConfig, Spreadable> & Pick<typeof ultracite, Spreadable>
 
 export default config

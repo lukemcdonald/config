@@ -1,4 +1,33 @@
 # Shared: Claude reviews a pull request and comments on it.
+#
+# To use it:
+#
+# 1. Install the Claude GitHub App on your repo: https://github.com/apps/claude
+# 2. Run `claude setup-token` and save the result as the CLAUDE_CODE_OAUTH_TOKEN Actions secret.
+# 3. Add this workflow. Don't switch the trigger to `pull_request_target`, because that
+#    gives the job your secrets on pull requests from forks.
+#
+#   name: Code review
+#
+#   on:
+#     pull_request:
+#       types: [opened, ready_for_review, reopened, synchronize]
+#
+#   concurrency:
+#     cancel-in-progress: true
+#     group: ${{ github.workflow }}-${{ github.ref }}
+#
+#   permissions:
+#     contents: read
+#     id-token: write
+#     issues: read
+#     pull-requests: read
+#
+#   jobs:
+#     review:
+#       uses: lukemcdonald/config/.github/workflows/code-review.yml@<commit-sha>
+#       secrets:
+#         CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
 name: Code review
 
 on:

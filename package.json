@@ -1,0 +1,61 @@
+{
+  "name": "@lukemcdonald/config",
+  "version": "1.0.0",
+  "description": "Shared Oxlint and Oxfmt config, built on Ultracite.",
+  "keywords": [
+    "oxfmt-config",
+    "oxlint-config",
+    "ultracite"
+  ],
+  "homepage": "https://github.com/lukemcdonald/config",
+  "bugs": {
+    "url": "https://github.com/lukemcdonald/config/issues"
+  },
+  "license": "MIT",
+  "author": "Luke McDonald",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lukemcdonald/config.git"
+  },
+  "files": [
+    "oxfmt.d.ts",
+    "oxfmt.js",
+    "oxlint.d.ts",
+    "oxlint.js"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./oxfmt": {
+      "types": "./oxfmt.d.ts",
+      "default": "./oxfmt.js"
+    },
+    "./oxlint": {
+      "types": "./oxlint.d.ts",
+      "default": "./oxlint.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "changeset": "changeset",
+    "fix": "oxlint --fix && oxfmt",
+    "release": "changeset publish",
+    "test": "node --test",
+    "validate": "oxlint && oxfmt --check && tsc && npm test"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.2.0",
+    "@types/node": "^24.19.5",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
+    "typescript": "^7.1.2",
+    "ultracite": "^8.4.3"
+  },
+  "peerDependencies": {
+    "oxfmt": ">=0.71.0 <1",
+    "oxlint": "^1.97.0",
+    "ultracite": "^8.4.0"
+  }
+}

@@ -1,5 +1,5 @@
-import oxfmt from '@lukemcdonald/config/oxfmt'
-import oxlint from '@lukemcdonald/config/oxlint'
+import oxfmt from '@thelukemcdonald/config/oxfmt'
+import oxlint from '@thelukemcdonald/config/oxlint'
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import ultracite from 'ultracite/oxfmt'

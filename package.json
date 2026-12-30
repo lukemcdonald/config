@@ -1,5 +1,5 @@
 {
-  "name": "@lukemcdonald/config",
+  "name": "@thelukemcdonald/config",
   "version": "1.0.0",
   "description": "Shared Oxlint and Oxfmt config, built on Ultracite.",
   "keywords": [

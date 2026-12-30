@@ -7,13 +7,13 @@ My shared [Oxlint](https://oxc.rs/docs/guide/usage/linter) and [Oxfmt](https://o
 ## Lint and format config
 
 ```sh
-npm install -D @lukemcdonald/config oxfmt oxlint ultracite
+npm install -D @thelukemcdonald/config oxfmt oxlint ultracite
 ```
 
 `oxlint.config.ts`. Pick the Ultracite presets the repo needs and list `shared` last:
 
 ```ts
-import shared from '@lukemcdonald/config/oxlint'
+import shared from '@thelukemcdonald/config/oxlint'
 import { defineConfig } from 'oxlint'
 import core from 'ultracite/oxlint/core'
 
@@ -27,7 +27,7 @@ export default defineConfig({
 `oxfmt.config.ts`. Oxfmt has no `extends`, so spread the config:
 
 ```ts
-import shared from '@lukemcdonald/config/oxfmt'
+import shared from '@thelukemcdonald/config/oxfmt'
 import { defineConfig } from 'oxfmt'
 
 export default defineConfig({

@@ -35,12 +35,10 @@ export default defineConfig({
 
 ## Workflows
 
-Each file starts with the setup to copy into your repo:
+Copy an example into your repo's `.github/workflows` folder:
 
-- [`pr-title.yml`](.github/workflows/pr-title.yml) checks that pull request titles follow Conventional Commits.
-- [`code-review.yml`](.github/workflows/code-review.yml) has Claude review pull requests.
-
-Replace `<commit-sha>` with a full commit SHA from this repo. Dependabot's `github-actions` updates can keep it current.
+- [`pr-title.yml`](examples/pr-title.yml) checks that pull request titles follow Conventional Commits.
+- [`code-review.yml`](examples/code-review.yml) has Claude review pull requests. Its setup steps are at the top of the file.
 
 ## Development
 

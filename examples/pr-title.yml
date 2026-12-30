@@ -1,0 +1,12 @@
+name: PR title
+
+on:
+  pull_request:
+    types: [edited, opened, reopened, synchronize]
+
+permissions:
+  pull-requests: read
+
+jobs:
+  title:
+    uses: lukemcdonald/config/.github/workflows/pr-title.yml@v1

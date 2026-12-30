@@ -1,19 +1,5 @@
 # Shared: checks that a PR title follows Conventional Commits, without a scope.
-#
-# To use it, add this workflow to your repo:
-#
-#   name: PR
-#
-#   on:
-#     pull_request:
-#       types: [edited, opened, reopened, synchronize]
-#
-#   permissions:
-#     pull-requests: read
-#
-#   jobs:
-#     title:
-#       uses: lukemcdonald/config/.github/workflows/pr-title.yml@<commit-sha>
+# Example: examples/pr-title.yml
 name: PR title
 
 on:

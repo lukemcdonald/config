@@ -2,7 +2,7 @@
 
 One version covers the config and the workflows.
 
-1. Run `npm run changeset` and commit the file with your change.
+1. Run `pnpm changeset` and commit the file with your change.
 2. Merging to `main` opens a `chore: version packages` pull request.
 3. Merging that one publishes to npm and tags the release.
 

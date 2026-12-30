@@ -43,7 +43,7 @@
     "fix": "oxlint --fix && oxfmt",
     "release": "changeset publish",
     "test": "node --test",
-    "validate": "oxlint && oxfmt --check && tsc && npm test"
+    "validate": "oxlint && oxfmt --check && tsc && pnpm test"
   },
   "devDependencies": {
     "@changesets/cli": "^3.2.0",
@@ -57,5 +57,6 @@
     "oxfmt": ">=0.71.0 <1",
     "oxlint": "^1.97.0",
     "ultracite": "^8.4.0"
-  }
+  },
+  "packageManager": "pnpm@12.31.0"
 }

@@ -33,8 +33,15 @@ jobs:
           node-version-file: .nvmrc
       - run: pnpm install --frozen-lockfile
       - run: pnpm validate
-      - uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
+      - id: changesets
+        uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         with:
           commit-message: 'chore: version packages'
           pr-title: 'chore: version packages'
           publish-script: pnpm run release
+      # Repos use the shared workflows at `@v1`, so point that tag at the new release.
+      - name: Move the major version tag
+        if: steps.changesets.outputs.published == 'true'
+        run: |
+          major="v$(node -p "require('./package.json').version.split('.')[0]")"
+          git push --force origin "$GITHUB_SHA:refs/tags/$major"

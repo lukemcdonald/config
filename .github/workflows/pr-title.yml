@@ -1,4 +1,5 @@
-# Shared: checks that a PR title follows Conventional Commits.
+# Shared: checks that a PR title follows Conventional Commits, without a scope.
+# Example: examples/pr-title.yml
 name: PR title
 
 on:

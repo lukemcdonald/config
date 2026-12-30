@@ -1,4 +1,5 @@
 # Shared: Claude reviews a pull request and comments on it.
+# Example: examples/code-review.yml
 name: Code review
 
 on:

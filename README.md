@@ -43,8 +43,8 @@ Copy an example into your repo's `.github/workflows` folder:
 ## Development
 
 ```sh
-npm install
-npm run validate
+pnpm install
+pnpm validate
 ```
 
 See [RELEASING.md](RELEASING.md) to publish.

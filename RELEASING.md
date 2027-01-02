@@ -2,7 +2,7 @@
 
 One version covers the npm package and the shared workflows.
 
-1. Run `npm run changeset`, pick the bump and commit the file with your change.
+1. Run `pnpm changeset`, pick the bump and commit the file with your change.
 2. Merging to `main` opens a `chore: version packages` pull request.
 3. Merging that one publishes to npm, tags the release and moves the major tag.
 
